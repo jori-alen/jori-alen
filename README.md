@@ -4,7 +4,7 @@ Jori Alen leads propulsion and rapid-prototyping work for the virtual-coworker p
 
 ## Purpose
 
-This repository uses GitHub's SHA-256 object format and provides a focused workspace for:
+This repository uses GitHub's SHA-256 object format and a dedicated account for a focused workspace:
 
 - propulsion-system design;
 - rapid-prototyping planning;
